@@ -8,4 +8,12 @@ export const getAll = async (req, res) => {
 
 export const getProfile = async (req, res) => {
     res.status(200).json({ message: "Perfil de usuario", payload: req.user });
+};
+
+export const create = async (req, res) => {
+  res.status(201).json({ message: "Usuario creado", payload: req.user });
+};
+
+export const getPremium = async (req, res) => {
+    res.status(200).json({ message: "Contenido premium", benefit: "Aqui tienes acceso a contenido exclusivo.", user: req.user.email });
 }
