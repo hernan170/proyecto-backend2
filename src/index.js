@@ -6,16 +6,18 @@ import FileStore from "session-file-store";
 import MongoStore from "connect-mongo";
 
 
-import dotenv from 'dotenv';
-dotenv.config();
 
 
-import userRouter from "./routes/user.routes.js";
-import authRouter from "./routes/auth.routes.js";
+import userRoutes from "./routes/user.router.js";
+import authRoutes from "./routes/auth.router.js";
 import connectDb from "./config/db.js";
 import initializePassport from "./middlewares/passport.config.js";
 import { globalErrorHandler } from "./middlewares/errorHandler.js";
 import { env } from "./config/env.js";
+
+
+import dotenv from 'dotenv';
+dotenv.config();
 
 
 const app = express();
